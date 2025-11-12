@@ -1,0 +1,12 @@
+.guest-item {
+  cursor: pointer;
+  margin: 10px 0;
+  padding: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.guest-item:hover {
+  background-color: coral;
+  color: white;
+  font-family: Arial, sans-serif;
+}
